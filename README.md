@@ -20,3 +20,9 @@ graph manipulation library in golang
 ### Pertify
 
 Install with: `go get -u moul.io/graphman/cmd/pertify`
+
+Use `pertify -f examples/pertify/house.yml --focus 5` to highlight the paths
+through task 5. The selected vertex is blue. Its upstream dependencies,
+downstream tasks and connecting edges are red. Other branches retain their
+original styling. Use a vertex ID from the generated graph, not the task
+title. Without `--focus`, Pertify highlights the shortest path as before.
